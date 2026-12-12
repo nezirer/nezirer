@@ -13,16 +13,16 @@
 </p>
 
 <p align="center">
-  <a href="https://nezirer.com"><img src="https://img.shields.io/badge/nezirer.com-ff6a1f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nezirer.com" /></a>
-  <a href="https://www.linkedin.com/in/nezir-erdinc/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:nezir.erdinc@icloud.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://nezirer.com"><img src="https://img.shields.io/badge/nezirer.com-ff6a1f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nezirer.com" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nezir-erdinc/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:nezir.erdinc@icloud.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=nezirer&label=Profile%20views&color=ff6a1f&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Cjs%2Chtml%2Cnodejs%2Cpostgres%2Cmysql%2Csklearn%2Cthreejs%2Cdocker%2Clinux%2Cgit%2Ccloudflare&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,cs,js,html,nodejs,postgres,mysql,sklearn,threejs,docker,linux,git,cloudflare" alt="Python, C#, JavaScript, HTML, Node.js, PostgreSQL, MySQL, scikit-learn, three.js, Docker, Linux, Git, Cloudflare" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cnodejs%2Cpostgres%2Csklearn%2Cthreejs%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cgcp&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,js,nodejs,postgres,sklearn,threejs,docker,linux,git,cloudflare,gcp" width="450" alt="Python, JavaScript, Node.js, PostgreSQL, scikit-learn, three.js, Docker, Linux, Git, Cloudflare, Google Cloud" />
   </picture>
 </p>
 
