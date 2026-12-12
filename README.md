@@ -20,10 +20,17 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cnodejs%2Cpostgres%2Csklearn%2Cthreejs%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cgcp&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,js,nodejs,postgres,sklearn,threejs,docker,linux,git,cloudflare,gcp" width="450" alt="Python, JavaScript, Node.js, PostgreSQL, scikit-learn, three.js, Docker, Linux, Git, Cloudflare, Google Cloud" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=light" /><img src="https://skillicons.dev/icons?i=py" width="36" alt="Python" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" /><img src="https://skillicons.dev/icons?i=js" width="36" alt="JavaScript" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light" /><img src="https://skillicons.dev/icons?i=nodejs" width="36" alt="Node.js" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" /><img src="https://skillicons.dev/icons?i=postgres" width="36" alt="PostgreSQL" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sklearn&theme=light" /><img src="https://skillicons.dev/icons?i=sklearn" width="36" alt="scikit-learn" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=threejs&theme=light" /><img src="https://skillicons.dev/icons?i=threejs" width="36" alt="three.js" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker&theme=light" /><img src="https://skillicons.dev/icons?i=docker" width="36" alt="Docker" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux&theme=light" /><img src="https://skillicons.dev/icons?i=linux" width="36" alt="Linux" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light" /><img src="https://skillicons.dev/icons?i=git" width="36" alt="Git" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare&theme=light" /><img src="https://skillicons.dev/icons?i=cloudflare" width="36" alt="Cloudflare" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gcp&theme=light" /><img src="https://skillicons.dev/icons?i=gcp" width="36" alt="Google Cloud" /></picture>
 </p>
 
 <p align="center">
