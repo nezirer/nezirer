@@ -1,15 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="nezirer-banner-light.gif" />
-    <img src="nezirer-banner.gif" alt="NEZIRER: Computer Engineer · AI · Automation · Data Science" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="terminal-light.svg" />
-    <img src="terminal.svg" alt="$ whoami: computer engineer who builds real systems" />
-  </picture>
+  <img src="commit-terminal.svg" width="100%" alt="1,920 contributions to becoming nezir erdinç: a contribution graph that draws my face while whoami, focus, building and next lines type out in cells" />
 </p>
 
 <p align="center">
