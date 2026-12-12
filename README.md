@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="commit-terminal.svg" width="100%" alt="1,920 contributions to becoming nezir erdinç: a contribution graph that draws my face while whoami, focus, building and next lines type out in cells" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="commit-terminal-light.svg" />
+    <img src="commit-terminal.svg" width="100%" alt="1,920 contributions to becoming nezir erdinç: a contribution graph that draws my face while whoami, focus, building and next lines type out in cells" />
+  </picture>
 </p>
 
 <p align="center">
